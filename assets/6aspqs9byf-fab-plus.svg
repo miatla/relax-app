@@ -1,0 +1,43 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="61.44" height="61.44" viewBox="0 0 61.44 61.44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Focus button">
+<g id="body" filter="url(#filter0_iif_0_19)">
+<circle cx="30.72" cy="30.72" r="30" fill="url(#paint0_linear_0_19)"/>
+</g>
+<g id="gloss" filter="url(#filter1_f_0_19)">
+<ellipse cx="24.12" cy="15.72" rx="13.8" ry="9" fill="white" fill-opacity="0.8"/>
+</g>
+<g id="icon">
+<path id="Vector" d="M30.72 23.1367V38.3033M23.1367 30.72H38.3033" stroke-width="2.49167" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_iif_0_19" x="-1.68" y="-2.28" width="63.12" height="63.72" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="3"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.85 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_19"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-2.4" dy="-3"/>
+<feGaussianBlur stdDeviation="3.6"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.78 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.2 0"/>
+<feBlend mode="normal" in2="effect1_innerShadow_0_19" result="effect2_innerShadow_0_19"/>
+<feGaussianBlur stdDeviation="0.36" result="effect3_foregroundBlur_0_19"/>
+</filter>
+<filter id="filter1_f_0_19" x="4.92" y="1.32" width="38.4" height="28.8" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2.7" result="effect1_foregroundBlur_0_19"/>
+</filter>
+<linearGradient id="paint0_linear_0_19" x1="0.72" y1="0.72" x2="60.72" y2="60.72" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFE9AE"/>
+<stop offset="0.38" stop-color="#F9B57F"/>
+<stop offset="0.72" stop-color="#EE8A78"/>
+<stop offset="1" stop-color="#C98AA6"/>
+</linearGradient>
+</defs>
+</svg>

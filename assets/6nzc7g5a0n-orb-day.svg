@@ -1,0 +1,40 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="34.816" height="34.816" viewBox="0 0 34.816 34.816" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Orb">
+<g id="body" filter="url(#filter0_iif_0_31)">
+<circle cx="17.408" cy="17.408" r="17" fill="url(#paint0_linear_0_31)"/>
+</g>
+<g id="gloss" filter="url(#filter1_f_0_31)">
+<ellipse cx="13.668" cy="8.908" rx="7.82" ry="5.1" fill="white" fill-opacity="0.8"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_iif_0_31" x="-0.952" y="-1.292" width="35.768" height="36.108" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="1.7"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.85 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_31"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-1.36" dy="-1.7"/>
+<feGaussianBlur stdDeviation="2.04"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.78 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.2 0"/>
+<feBlend mode="normal" in2="effect1_innerShadow_0_31" result="effect2_innerShadow_0_31"/>
+<feGaussianBlur stdDeviation="0.204" result="effect3_foregroundBlur_0_31"/>
+</filter>
+<filter id="filter1_f_0_31" x="2.788" y="0.748" width="21.76" height="16.32" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1.53" result="effect1_foregroundBlur_0_31"/>
+</filter>
+<linearGradient id="paint0_linear_0_31" x1="0.408" y1="0.408" x2="34.408" y2="34.408" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFE9AE"/>
+<stop offset="0.38" stop-color="#F9B57F"/>
+<stop offset="0.72" stop-color="#EE8A78"/>
+<stop offset="1" stop-color="#C98AA6"/>
+</linearGradient>
+</defs>
+</svg>
